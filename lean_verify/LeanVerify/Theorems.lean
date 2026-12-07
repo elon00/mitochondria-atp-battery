@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms mitochondria_atp_battery_reentrancy_blocked
+#print axioms mitochondria_atp_battery_underpaid_rejected
+#print axioms mitochondria_atp_battery_zero_owner_rejected
+#print axioms mitochondria_atp_battery_mint_preserves_cap
+#print axioms mitochondria_atp_battery_mint_conserves_supply_diff
+end LeanVerify
